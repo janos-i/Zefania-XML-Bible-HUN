@@ -10,14 +10,14 @@
 <!-- Visit the online documentation for Zefania XML Markup -->
 <!-- https://sourceforge.net/projects/zefania-sharp/files/Tools/Zefania%20XML%20Modulvalidator/ -->
 <!-- Tool for modul creators -->
-<XMLBIBLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" biblename="HUN" version="3.0.0.9.3" xsi:noNamespaceSchemaLocation="zef2005.xsd" type="x-bible" status="v" revision="3">
+<XMLBIBLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" biblename="HUN" version="3.0.0.9.3" xsi:noNamespaceSchemaLocation="zef2005.xsd" type="x-bible" status="v" revision="4">
   <INFORMATION>
     <title>Károli Gáspár fordítású Biblia 1908</title>
     <creator>Károli Gáspár</creator>
     <subject>Szent Biblia</subject>
     <description>Károli Gáspár fordítású Biblia. Az Istennek Ó- és Újszövetségében foglaltatott Szentírás. Részben átdolgozott kiadás.</description>
     <publisher>Free Bible Software Group</publisher>
-    <date>2025-10-04</date>
+    <date>2026-11-15</date>
     <format>Zefania XML Bible Markup Language</format>
     <identifier>HUN</identifier>
     <source>https://sourceforge.net/projects/zefania-sharp/files/Bibles/</source>
@@ -687,7 +687,7 @@
       <VERS vnumber="20">És sietett és kiüríté vedrét a vályúba és ismét elfuta a forrásra meríteni, és meríte mind az ő tevéinek.</VERS>
       <VERS vnumber="21">Az ember pedig álmélkodva néz vala reá, és veszteg hallgat vala, tudni akarván: vajon szerencséssé teszi-e az Úr az ő útját, vagy nem.</VERS>
       <VERS vnumber="22">És lőn, mikor a tevék már eleget ittak, elévőn az ember egy aranyfüggőt, amelynek súlya fél siklus, és két karperecet, amelynek súlya tíz arany.</VERS>
-      <VERS vnumber="23">És monda: Kinek a leánya [vagy] te? kérlek mondd meg nekem: van-e a te atyádnak házában hálásra való helyünk?</VERS>
+      <VERS vnumber="23">És monda: Kinek a leánya [vagy] te? Kérlek mondd meg nekem: van-e a te atyádnak házában hálásra való helyünk?</VERS>
       <VERS vnumber="24">Az pedig felele neki: Bethuél leánya vagyok a Milkha fiáé, akit ő Nákhornak szült.</VERS>
       <VERS vnumber="25">Azt is mondá: Szalma is, abrak is bőven van minálunk, és hálásra való hely is van.</VERS>
       <VERS vnumber="26">Meghajtá azért magát az ember, és imádá az Urat.</VERS>
@@ -851,7 +851,7 @@
       <VERS vnumber="42">Mikor pedig hírül vivék Rebekának, az ő nagyobbik fiának Ézsaúnak beszédeit, elkülde és magához hívatá az ő kisebbik fiát Jákóbot, és monda neki: Íme Ézsaú a te bátyád azzal fenyeget, hogy megöl téged.</VERS>
       <VERS vnumber="43">Most azért fiam, hallgass az én szavamra, és kelj fel és fuss Lábánhoz az én bátyámhoz Háránba,</VERS>
       <VERS vnumber="44">És maradj nála egy kevés ideig, míg a te bátyád haragja elmúlik;</VERS>
-      <VERS vnumber="45">Míg elfordul a te bátyád haragja te rólad, és elfelejtkezik arról amit rajta elkövettél: akkor elküldök és haza hozatlak téged: miért fosztatnám meg mindkettőtöktől egy napon?</VERS>
+      <VERS vnumber="45">Míg elfordul a te bátyád haragja terólad, és elfelejtkezik arról amit rajta elkövettél: akkor elküldök és haza hozatlak téged: miért fosztatnám meg mindkettőtöktől egy napon?</VERS>
       <VERS vnumber="46">Izsáknak pedig monda Rebeka: Eluntam életemet a khitteusok leányai miatt. Ha Jákób a khitteusok leányai közül vesz feleséget, amilyenek ezek is, ez ország leányai közül valók; minek nekem az élet?</VERS>
     </CHAPTER>
     <CHAPTER cnumber="28">
@@ -2159,7 +2159,7 @@
       <VERS vnumber="12">Mikor azért Mózes kezei elnehezedének, követ hozának és alája tevék, hogy arra üljön; Áron pedig és Húr tartják vala az ő kezeit, egy felől az egyik, más felől a másik, és felemelve maradának kezei a nap lementéig.</VERS>
       <VERS vnumber="13">Józsué pedig leveré Amáleket és az ő népét fegyver élével.</VERS>
       <VERS vnumber="14">És monda az Úr Mózesnek: Írd meg ezt emlékezetül könyvbe és add tudtára Józsuénak, hogy mindenestől eltörlöm Amálek emlékezetét az ég alól.</VERS>
-      <VERS vnumber="15">És építe Mózes oltárt és nevezé nevét Jehova-Nisszi-nek.</VERS>
+      <VERS vnumber="15">És építe Mózes oltárt és nevezé nevét Jehova-Nisszinek.</VERS>
       <VERS vnumber="16">És monda: Megesküdött az Úr, hogy harca lesz az Úrnak Amálek ellen nemzetségről nemzetségre.</VERS>
     </CHAPTER>
     <CHAPTER cnumber="18">
@@ -3520,7 +3520,7 @@
       <VERS vnumber="21">A te magzatodból ne adj, hogy oda áldozzák a Moloknak, és meg ne szentségtelenítsd a te Istenednek nevét. Én vagyok az Úr.</VERS>
       <VERS vnumber="22">Férfiúval ne hálj úgy, amint asszonnyal hálnak: utálatosság az.</VERS>
       <VERS vnumber="23">És semmiféle barommal se közösülj, hogy azzal magadat megfertőztessed, és asszony se álljon meg barom előtt, hogy meghágja őt; fertelmesség az.</VERS>
-      <VERS vnumber="24">Egyikkel se fertőztessétek meg magatokat ezek közül; mert mindezekkel ama pogányok fertőztették meg magukat, kiket én kiűzök ti előletek.</VERS>
+      <VERS vnumber="24">Egyikkel se fertőztessétek meg magatokat ezek közül; mert mindezekkel ama pogányok fertőztették meg magukat, kiket én kiűzök tielőletek.</VERS>
       <VERS vnumber="25">És fertőzötté lett az a föld, de meglátogatom azon az ő gonoszságát, mert kiokádja az a föld az ő lakosait.</VERS>
       <VERS vnumber="26">Tartsátok meg azért ti az én rendeléseimet és végzéseimet, és ez utálatosságok közül semmit meg ne cselekedjetek, se a bennszülött, se a közöttetek tartózkodó jövevény:</VERS>
       <VERS vnumber="27">(Mert mindezeket az utálatosságokat megcselekedték annak a földnek lakosai, amely előttetek van; és fertelmessé lőn az a föld),</VERS>
@@ -4328,7 +4328,7 @@
       <VERS vnumber="14">Nem viselhetem én magam mind ez egész népet; mert erőm felett van.</VERS>
       <VERS vnumber="15">Ha így cselekszel velem, kérlek ölj meg engemet, ölj meg ha kedves vagyok előtted, hogy ne lássam az én nyomorúságomat.</VERS>
       <VERS vnumber="16">Monda azért az Úr Mózesnek: Gyűjts egybe nekem hetven férfiút Izrael vénei közül, akikről tudod, hogy vénei a népnek és annak elöljárói, és vidd őket a gyülekezet sátorához, és álljanak ott veled.</VERS>
-      <VERS vnumber="17">Akkor alá szállok, és szólok ott veled, és elszakasztok abból a lélekből, amely tebenned van, és teszem őbeléjük, hogy viseljék teveled a népnek terhét, és ne viseljed te magad.</VERS>
+      <VERS vnumber="17">Akkor alászállok, és szólok ott veled, és elszakasztok abból a lélekből, amely tebenned van, és teszem őbeléjük, hogy viseljék teveled a népnek terhét, és ne viseljed te magad.</VERS>
       <VERS vnumber="18">A népnek pedig mondd meg: Készítsétek el magatokat holnapra, és húst esztek; mert sírtatok az Úr hallására, mondván: Kicsoda ad nekünk húst ennünk? mert jobban vala nekünk dolgunk Egyiptomban. Azért az Úr ad nektek húst és enni fogtok.</VERS>
       <VERS vnumber="19">Nem [csak] egy napon esztek, sem két napon, sem öt napon, sem tíz napon, sem húsz napon;</VERS>
       <VERS vnumber="20">Hanem egy egész hónapig, míglen kijön az orrotokon, és utálatossá lesz előttetek; mivelhogy megvetettétek az Urat, aki közöttetek van; és sírtatok őelőtte mondván: Miért jöttünk ide ki Egyiptomból?</VERS>
@@ -4336,7 +4336,7 @@
       <VERS vnumber="22">Nemde juhok és ökrök vágattatnak-e nekik, hogy elég legyen nekik? vagy a tengernek minden hala összegyűjtetik-e nekik, hogy elég legyen nekik?</VERS>
       <VERS vnumber="23">Akkor monda az Úr Mózesnek: Avagy megrövidült-e az Úrnak keze? Majd meglátod: beteljesedik-e neked az én beszédem vagy nem?</VERS>
       <VERS vnumber="24">Kiméne azért Mózes, és elmondá a népnek az Úr beszédét, és összegyűjte hetven férfiút a nép vénei közül, és állatá őket a sátor körül.</VERS>
-      <VERS vnumber="25">Akkor leszálla az Úr felhőben, és szóla neki, és elszakaszta abból a lélekből, amely vala őbenne, és adá a hetven vén férfiúba. Mihelyt pedig megnyugovék ő rajtuk a lélek, menten prófétálának, de nem többé.</VERS>
+      <VERS vnumber="25">Akkor leszálla az Úr felhőben, és szóla neki, és elszakaszta abból a lélekből, amely vala őbenne, és adá a hetven vén férfiúba. Mihelyt pedig megnyugovék őrajtuk a lélek, menten prófétálának, de nem többé.</VERS>
       <VERS vnumber="26">Két férfiú azonban elmaradt vala a táborban; egyiknek neve Eldád, a másiknak neve Médád, és ezeken is megnyugodott vala a lélek; mert azok is az összeírottak közül valók, de nem mentek vala el a sátorhoz, és mégis prófétálának a táborban.</VERS>
       <VERS vnumber="27">Elfutamodék azért egy ifjú, és megjelenté Mózesnek, és monda: Eldád és Médád prófétálnak a táborban.</VERS>
       <VERS vnumber="28">Akkor felele Józsué, a Nún fia, Mózes szolgája, az ő választottai közül való, és monda: Uram, Mózes, tiltsd meg őket!</VERS>
@@ -5592,7 +5592,7 @@
       <VERS vnumber="20">És írd fel azokat a te házadnak ajtófeleire és a te kapuidra;</VERS>
       <VERS vnumber="21">Hogy megsokasodjanak a ti napjaitok és fiaitoknak napjai azon a földön, amely felől megesküdt az Úr a ti atyáitoknak, hogy nekik adja mindaddig, amíg az ég a föld felett lészen.</VERS>
       <VERS vnumber="22">Mert ha szorosan megtartjátok mind e parancsolatot, amelyet én parancsolok nektek, hogy aszerint cselekedjetek; ha szeretitek az Urat, a ti Isteneteket, ha minden ő utain jártok, és őhozzá ragaszkodtok:</VERS>
-      <VERS vnumber="23">Akkor kiűzi az Úr mind azokat a nemzeteket ti előletek, és úrrá lesztek nálatoknál nagyobb és erősebb nemzeteken.</VERS>
+      <VERS vnumber="23">Akkor kiűzi az Úr mind azokat a nemzeteket tielőletek, és úrrá lesztek nálatoknál nagyobb és erősebb nemzeteken.</VERS>
       <VERS vnumber="24">Minden hely, amelyet lábatok talpa megnyom, tiétek lesz, a pusztától a Libanonig, és a folyóvíztől, az Eufrátesz folyóvizétől a nyugati tengerig lesz a ti határotok.</VERS>
       <VERS vnumber="25">Nem állhat meg senki előttetek; azt műveli az Úr, a ti Istenetek, hogy féljenek és rettegjenek titeket az egész föld színén, amelyre rátapostok, amint megmondotta nektek.</VERS>
       <VERS vnumber="26">Lásd, én adok ma előtökbe áldást és átkot!</VERS>
@@ -6920,7 +6920,7 @@
       <VERS vnumber="2">Előhívá ekkor Józsué az egész Izraelt, annak véneit, fejeit, bíráit és felügyelőit, és monda nekik: Én megvénhedtem és megidősödtem.</VERS>
       <VERS vnumber="3">Magatok is láttatok mindent, amit az Úr, a ti Istenetek mind eme népekkel cselekedett tielőttetek; mivelhogy maga az Úr, a ti Istenetek harcolt értetek.</VERS>
       <VERS vnumber="4">Íme elosztám nektek sors által a fennmaradt népeket örökségül a ti nemzetségeitek szerint, a Jordántól kezdve, és mindazokat a népeket, amelyeket kipusztítottam, és a nagy tengert is napnyugat felől.</VERS>
-      <VERS vnumber="5">Az Úr pedig, a ti Istenetek kiűzi őket a ti orcátok elől, és kiűzi őket ti előletek, hogy örököseivé legyetek az ő földjüknek, amint megmondotta vala nektek az Úr, a ti Istenetek.</VERS>
+      <VERS vnumber="5">Az Úr pedig, a ti Istenetek kiűzi őket a ti orcátok elől, és kiűzi őket tielőletek, hogy örököseivé legyetek az ő földjüknek, amint megmondotta vala nektek az Úr, a ti Istenetek.</VERS>
       <VERS vnumber="6">Legyetek azért igen erősek, hogy megtartsátok és megcselekedjétek mind azt, ami meg van írva a Mózes törvényének könyvében; hogy el ne távozzatok attól se jobb kézre, se bal kézre;</VERS>
       <VERS vnumber="7">Hogy össze ne elegyedjetek ezekkel a népekkel, azokkal, amelyek fennmaradtak közöttetek; isteneiknek nevét ki se ejtsétek, azokra ne esküdjetek, se ne szolgáljatok nekik, se előttük meg ne hajoljatok;</VERS>
       <VERS vnumber="8">Hanem ragaszkodjatok az Úrhoz, a ti Istenetekhez, amiképpen e mai napig cselekedtetek!</VERS>
@@ -6928,7 +6928,7 @@
       <VERS vnumber="10">Egy férfiú közületek elűz ezret, mert az Úr, a ti Istenetek az, aki harcol értetek, amiképpen megmondta vala nektek.</VERS>
       <VERS vnumber="11">Azért igen vigyázzatok magatokra, hogy szeressétek az Urat, a ti Isteneteket!</VERS>
       <VERS vnumber="12">Mert ha elfordulván elfordultok [tőle] és ragaszkodtok e népek maradékaihoz, amelyek itt maradtak tiközöttetek; és sógorságot köttök ővelük és összeelegyedtek velük és ők veletek:</VERS>
-      <VERS vnumber="13">Bizonnyal megtudjátok majd, hogy az Úr, a ti Istenetek ki nem űzi többé e népeket ti előletek; sőt inkább lesznek ti nektek tőrré és hurokká, oldalaitokban ostorrá, szemeitekben pedig tövisekké, míglen kivesztek erről a jó földről, amelyet az Úr, a ti Istenetek adott ti nektek.</VERS>
+      <VERS vnumber="13">Bizonnyal megtudjátok majd, hogy az Úr, a ti Istenetek ki nem űzi többé e népeket tielőletek; sőt inkább lesznek ti nektek tőrré és hurokká, oldalaitokban ostorrá, szemeitekben pedig tövisekké, míglen kivesztek erről a jó földről, amelyet az Úr, a ti Istenetek adott ti nektek.</VERS>
       <VERS vnumber="14">Én pedig íme megyek már a minden földinek útján: Tudjátok meg azért teljes szívetek és teljes lelketek szerint, hogy egy szó sem esett el mindama jó szóból, amelyeket az Úr, a ti Istenetek szólott vala felőletek. Minden betelt rajtatok, egy szó sem esett el azokból!</VERS>
       <VERS vnumber="15">De amiképpen betelt rajtatok mind az a jó szó, amelyeket az Úr, a ti Istenetek szólott vala felőletek: akképpen teljesíti majd rajtatok mind a gonosz szót [is] az Úr, míglen kipusztít titeket e jó földről, amelyet az Úr, a ti Istenetek adott ti nektek.</VERS>
       <VERS vnumber="16">Ha általhágjátok az Úrnak, a ti Isteneteknek szövetségét, amelyet parancsolt nektek, és elmentek és szolgáltok idegen isteneknek, és meghajoltok azok előtt: akkor felgerjed ellenetek az Úrnak haragja, és hamar kivesztek e jó földről, amelyet ő adott nektek.</VERS>
@@ -7468,7 +7468,7 @@
       <VERS vnumber="25">Lőn pedig, hogy mikor megvidámult az ő szívük, mondának: Hívjátok Sámsont, hadd játszék előttünk. És előhívák Sámsont a fogházból, és játszék ő előttük, és az oszlopok közé állították őt.</VERS>
       <VERS vnumber="26">Sámson pedig monda a fiúnak, aki őt kézenfogva vezette: Eressz el, hadd fogjam meg az oszlopokat, amelyeken a ház nyugszik, és hadd támaszkodjam hozzájuk.</VERS>
       <VERS vnumber="27">A ház pedig tele volt férfiakkal és asszonyokkal, és ott voltak a filiszteusok összes fejedelmei, és a tetőzeten közel háromezren, férfiak és asszonyok, a Sámson játékának nézői.</VERS>
-      <VERS vnumber="28">Ekkor Sámson az Úrhoz kiáltott, és monda: Uram, Isten, emlékezzél meg, kérlek, én rólam, és erősíts meg engemet, csak [még] ez egyszer, óh Isten! hadd álljak egyszer bosszút a filiszteusokon két szemem világáért!</VERS>
+      <VERS vnumber="28">Ekkor Sámson az Úrhoz kiáltott, és monda: Uram, Isten, emlékezzél meg, kérlek, énrólam, és erősíts meg engemet, csak [még] ez egyszer, óh Isten! hadd álljak egyszer bosszút a filiszteusokon két szemem világáért!</VERS>
       <VERS vnumber="29">És átfogta Sámson a két középső oszlopot, melyeken a ház nyugodott, az egyiket jobb kezével, a másikat bal kezével, és hozzájuk támaszkodott.</VERS>
       <VERS vnumber="30">És monda Sámson: Hadd vesszek el én is a filiszteusokkal! És nagy erővel megrándította [az oszlopokat], és rászakadt a ház a fejedelmekre és az egész népre, mely abban volt, úgy hogy többet megölt halálával, mint amennyit megölt életében.</VERS>
       <VERS vnumber="31">És lementek az ő testvérei és atyjának egész háza, és elvivék őt, és hazatérvén, eltemették Córa és Estháol között, atyjának, Manoahnak sírjába, minekutána húsz esztendeig ítélte az Izraelt.</VERS>
@@ -9433,7 +9433,7 @@
       <VERS vnumber="28">És eljutott ez a hír Joábhoz, mert Joáb Adóniához hajlott vala, noha azelőtt nem hajlott vala Absolonhoz, és elfuta Joáb az Úrnak sátorába, és megfogá az oltárnak szarvait.</VERS>
       <VERS vnumber="29">Hírül adák pedig Salamon királynak, hogy Joáb az Úrnak sátorához futott, és íme az oltár mellett áll. Ekkor elküldé Salamon Benáját, a Jójada fiát, mondván: Menj el, vágd le őt.</VERS>
       <VERS vnumber="30">Mikor pedig Benája az Úrnak sátorához ért, monda neki: Ezt mondja a király: Jöjj ki. Kinek felele [Joáb]: Nem, itt akarok meghalni. És megvivé Benája a királynak e dolgot, mondván: Így szólott Joáb és így felelt nekem.</VERS>
-      <VERS vnumber="31">És monda neki a király: Cselekedjél úgy, amint szólott; vágd le őt és temesd el, hogy elvedd az ártatlan vért, amelyet kiontott Joáb, én rólam és az én atyámnak házáról.</VERS>
+      <VERS vnumber="31">És monda neki a király: Cselekedjél úgy, amint szólott; vágd le őt és temesd el, hogy elvedd az ártatlan vért, amelyet kiontott Joáb, énrólam és az én atyámnak házáról.</VERS>
       <VERS vnumber="32">És fordítsa az Úr az ő fejére az ő vérét, amiért nálánál igazabb és jobb két férfira támadott, és megölé őket fegyverrel az én atyámnak, Dávidnak tudta nélkül, [tudniillik] Abnert, Nérnek fiát, az Izrael seregének fővezérét és Amasát, Jéternek fiát, Júda vitézeinek fővezérét.</VERS>
       <VERS vnumber="33">Ezeknek a vére térjen Joáb fejére és az ő magvának fejére mindörökké: Dávidnak pedig és az ő magvának és az ő házának és királyi székének békessége legyen az Úrtól mindörökké.</VERS>
       <VERS vnumber="34">És elméne Benája, Jójada fia, és reá rohanván megölé őt; és eltemetteték az ő házában, a pusztában.</VERS>
@@ -9930,7 +9930,7 @@
       <VERS vnumber="20">És Benhadád engedelmeskedett Asa királynak és elküldé az ő seregeinek vezéreit az Izrael városai ellen; és bevevé Hijont és Dánt, és Abel Beth-Maakát, és az egész Kinneróthot a Nafthali egész földével.</VERS>
       <VERS vnumber="21">Mikor pedig Baása ezt meghallotta, abbahagyta Ráma építését, és lakék Thirsában.</VERS>
       <VERS vnumber="22">Akkor Asa király egybegyűjté az egész Júdát, senkit ki nem hagyván, és elhordák Rámának mind köveit, mind fáját, amelyekkel Baása épített volt, és építé azokból Asa király Gébát, a Benjámin nemzetségében és Mispát.</VERS>
-      <VERS vnumber="23">Asának minden egyéb dolgai pedig és egész uralkodása és valamit cselekedett, és a városok, amelyeket épített, vajon nincsenek-e megírva a Júda királyainak krónika-könyvében? kivéve azt, hogy vénségében megbetegedett a lábaira.</VERS>
+      <VERS vnumber="23">Asának minden egyéb dolgai pedig és egész uralkodása és valamit cselekedett, és a városok, amelyeket épített, vajon nincsenek-e megírva a Júda királyainak krónikakönyvében? Kivéve azt, hogy vénségében megbetegedett a lábaira.</VERS>
       <VERS vnumber="24">És elaluvék Asa az ő atyáival, és eltemetteték az ő atyáival Dávidnak, az ő atyjának városában. És Jósafát, az ő fia, uralkodék helyette.</VERS>
       <VERS vnumber="25">Izraelben pedig Nádáb, a Jeroboám fia lett a király, Asának, a júdabeli királynak második esztendejében; és két esztendeig uralkodék Izraelen;</VERS>
       <VERS vnumber="26">És gonoszul cselekedék az Úrnak szemei előtt és jára az ő atyjának útján és annak vétkében, amellyel bűnbe ejtette volt az Izraelt.</VERS>
@@ -10749,7 +10749,7 @@
       <VERS vnumber="11">És elhurcolta Asszíria királya az Izraelt Asszíriába, és letelepíté Halába, Háborba, a Gózán folyó mellé, és a médeusok városaiba;</VERS>
       <VERS vnumber="12">Azért, mert nem hallgattak az Úrnak, az ő Istenüknek szavára, hanem megszegték az ő szövetségét, mindazokat, amelyeket Mózes, az Úr szolgája parancsolt vala; sem nem hallgattak rájuk, sem nem cselekedték azokat.</VERS>
       <VERS vnumber="13">Ezékiás királynak pedig tizennegyedik esztendejében feljött Sénakhérib, Asszíria királya Júdának minden kerített városa ellen, és elfoglalta azokat.</VERS>
-      <VERS vnumber="14">Akkor elküldött Ezékiás, Júda királya Asszíria királyához Lákisba, ezt üzenvén: Vétkeztem, térj el én rólam; amit rám vetsz, elviselem! És Asszíria királya Ezékiásra, Júda királyára háromszáz tálentum ezüstöt és harminc tálentum aranyat vetett ki.</VERS>
+      <VERS vnumber="14">Akkor elküldött Ezékiás, Júda királya Asszíria királyához Lákisba, ezt üzenvén: Vétkeztem, térj el énrólam; amit rám vetsz, elviselem! És Asszíria királya Ezékiásra, Júda királyára háromszáz tálentum ezüstöt és harminc tálentum aranyat vetett ki.</VERS>
       <VERS vnumber="15">És Ezékiás oda adott minden ezüstöt, amely találtatott az Úr házában és a király házának kincsei között.</VERS>
       <VERS vnumber="16">Ugyanebben az időben fosztotta meg Ezékiás az Úr templomának ajtajait és az ajtók félfáit, amelyeket Ezékiás, Júda királya maga boríttatott be, és oda adta azokat Asszíria királyának.</VERS>
       <VERS vnumber="17">És Asszíria királya [mégis] oda küldte Thartánt, Rabsárist és Rabsakét Lákisból Ezékiás királyhoz igen nagy haddal Jeruzsálembe, és felmenének és jutának Jeruzsálembe, és feljövén és oda érvén, megállának a felső halastó zsilipjénél, amely a ruhafestő útja mellett van.</VERS>
@@ -13594,7 +13594,7 @@
       <VERS vnumber="11">És megfeddém a fejedelmeket, és mondék: Miért hagyatott el az Isten háza? És egybegyűjtvén a [lévitákat], helyükre állítám őket;</VERS>
       <VERS vnumber="12">Az egész Júda pedig meghozá az olajnak, a mustnak és a gabonának tizedét a tárházakba.</VERS>
       <VERS vnumber="13">És felügyelőkké rendelém a tárházak fölé Selemiát, a papot, Sádókot, az írástudót és Pedáját a léviták közül, és melléjük Hanánt, ki Zakkur fia, ki Mattánia fia vala, mivelhogy híveknek ítéltettek volt és az ő tisztük vala kiosztani atyjukfiainak [részét].</VERS>
-      <VERS vnumber="14">Emlékezzél meg én rólam én Istenem ezért, és ne engedd, hogy eltöröltessenek az én jótéteményeim, melyeket cselekedtem vala az én Istenem házával és rendtartásaival!</VERS>
+      <VERS vnumber="14">Emlékezzél meg énrólam én Istenem ezért, és ne engedd, hogy eltöröltessenek az én jótéteményeim, melyeket cselekedtem vala az én Istenem házával és rendtartásaival!</VERS>
       <VERS vnumber="15">Azon napokban láttam Júdában, hogy sajtót taposnak szombaton és gabonát hoznak be, szamarakra rakván, sőt bort, szőlőt és olajat is és mindenféle terhet behoznak Jeruzsálembe szombat napon, és bizonyságot tevék [ellenük], amely napon eleséget árulnak vala.</VERS>
       <VERS vnumber="16">Tírusiak is lakozának [a város]ban, akik hoznak vala halat és mindenféle árút, melyeket eladnak vala szombat napon Júda fiainak Jeruzsálemben.</VERS>
       <VERS vnumber="17">Annak okáért megfeddém Júda elöljáróit, és mondám nekik: Micsoda gonosz dolog ez, amit ti cselekesztek, hogy megfertőztetitek a szombatnak napját?</VERS>
@@ -17051,7 +17051,7 @@
       <VERS vnumber="8">Az ő szentélyében szólott az Isten: Örvendezek, hogy eloszthatom Sikhemet, és felmérhetem Sukkótnak völgyét.</VERS>
       <VERS vnumber="9">Enyém Gileád, enyém Manassé; Efraim az én fejemnek védelme, Júda az én törvényrendelőm.</VERS>
       <VERS vnumber="10">Moáb az én mosdómedencém, Edomra az én saruimat vetem, Filisztea felett kacagok.</VERS>
-      <VERS vnumber="11">Kicsoda visz el engem a kerített városba? kicsoda vezérel engem Edomig?</VERS>
+      <VERS vnumber="11">Kicsoda visz el engem a kerített városba? Kicsoda vezérel engem Edomig?</VERS>
       <VERS vnumber="12">Nem te vagy-e, oh Isten, aki megvetettél minket, hogy ki ne menj, oh Isten, a mi seregeinkkel?</VERS>
       <VERS vnumber="13">Adj szabadulást nekünk az ellenségtől, mert hiábavaló az emberi segítség!</VERS>
       <VERS vnumber="14">Istennel hatalmasan cselekszünk, és ő megtapodja ellenségeinket.</VERS>
@@ -17155,7 +17155,7 @@
       <VERS vnumber="9">Izrael, te az Úrban bízzál; az ilyenek segítsége és pajzsa ő!</VERS>
       <VERS vnumber="10">Áronnak háza, az Úrban bízzál; az ilyenek segítsége és pajzsa ő!</VERS>
       <VERS vnumber="11">Akik félitek az Urat, az Úrban bízzatok; az ilyenek segítsége és pajzsa ő.</VERS>
-      <VERS vnumber="12">Az Úr megemlékezik mi rólunk [és] megáld [minket]; megáldja Izrael házát, megáldja Áronnak házát.</VERS>
+      <VERS vnumber="12">Az Úr megemlékezik mirólunk [és] megáld [minket]; megáldja Izrael házát, megáldja Áronnak házát.</VERS>
       <VERS vnumber="13">Megáldja azokat, akik félik az Urat, a kicsinyeket és a nagyokat.</VERS>
       <VERS vnumber="14">Szaporítson titeket az Úr, titeket és a ti fiaitokat.</VERS>
       <VERS vnumber="15">Áldottai vagytok ti az Úrnak, aki teremtette a mennyet és a földet.</VERS>
@@ -18209,7 +18209,7 @@
       <VERS vnumber="19">Meghajtják magukat a gonoszok a jók előtt, és a hamisak az igaznak kapujánál.</VERS>
       <VERS vnumber="20">Még az ő felebarátjánál is utálatos a szegény; a gazdagnak pedig sok a barátja.</VERS>
       <VERS vnumber="21">Aki megutálja az ő felebarátját, vétkezik; aki pedig a szegényekkel kegyelmességet cselekszik, boldog az!</VERS>
-      <VERS vnumber="22">Nemde tévelyegnek, akik gonoszt szereznek? kegyelmesség pedig és igazság a jó szerzőknek.</VERS>
+      <VERS vnumber="22">Nemde tévelyegnek, akik gonoszt szereznek? Kegyelmesség pedig és igazság a jó szerzőknek.</VERS>
       <VERS vnumber="23">Minden munkából nyereség lesz; de az ajkaknak beszédéből csak szűkölködés.</VERS>
       <VERS vnumber="24">A bölcseknek ékességük az ő gazdagságuk; a tudatlanok bolondsága [pedig csak] bolondság.</VERS>
       <VERS vnumber="25">Lelkeket szabadít meg az igaz bizonyság; hazugságokat szól pedig az álnok.</VERS>
@@ -18506,7 +18506,7 @@
       <VERS vnumber="26">Adjad, fiam, a te szívedet nekem, és a te szemeid az én utaimat megőrizzék.</VERS>
       <VERS vnumber="27">Mert mély verem a tisztátalan asszony, és szoros kút az idegen asszony.</VERS>
       <VERS vnumber="28">És az, mint a tolvaj leselkedik, és az emberek közt a hitetleneket szaporítja.</VERS>
-      <VERS vnumber="29">Kinek jaj? kinek oh jaj? kinek versengések? kinek panasz? kinek ok nélkül való sebek? kinek szemeknek veressége?</VERS>
+      <VERS vnumber="29">Kinek jaj? Kinek oh, jaj? Kinek versengések? Kinek panasz? Kinek ok nélkül való sebek? Kinek szemeknek veressége?</VERS>
       <VERS vnumber="30">A bornál mulatóknak, akik mennek a jó bor kutatására.</VERS>
       <VERS vnumber="31">Ne nézd a bort, mily veres színt játszik, mint mutatja a pohárban az ő csillogását; könnyen alá csuszamlik,</VERS>
       <VERS vnumber="32">Végre, mint a kígyó, megmar, és mint a mérges kígyó, megcsíp.</VERS>
@@ -20244,7 +20244,7 @@
       <VERS vnumber="12">Íme, ezek messziről jönnek íme, amazok észak és a tenger felől, és amazok Sinnek földéről!</VERS>
       <VERS vnumber="13">Ujjongjatok egek, és föld örvendezz, ujjongva énekeljetek hegyek; mert megvigasztalá népét az Úr, és könyörül szegényein!</VERS>
       <VERS vnumber="14">És szól Sion: Elhagyott az Úr engem, és rólam elfeledkezett az Úr!</VERS>
-      <VERS vnumber="15">Hát elfeledkezhetik-e az anya gyermekéről, hogy ne könyörüljön méhe fián? És ha elfeledkeznének is ezek: én te rólad el nem feledkezem.</VERS>
+      <VERS vnumber="15">Hát elfeledkezhetik-e az anya gyermekéről, hogy ne könyörüljön méhe fián? És ha elfeledkeznének is ezek: én terólad el nem feledkezem.</VERS>
       <VERS vnumber="16">Íme, az én markaimba metszettelek fel téged, kőfalaid előttem vannak szüntelen.</VERS>
       <VERS vnumber="17">Elősietnek fiaid, rombolóid és pusztítóid eltávoznak belőled.</VERS>
       <VERS vnumber="18">Emeld fel körös-körül szemeidet, és lássad, mindnyájan egybegyűlnek, hozzád jönnek. Élek én, így szól az Úr, hogy fölrakod mindnyájukat, mint ékszert, és felkötöd, mint menyasszony.</VERS>
@@ -20265,9 +20265,9 @@
       <VERS vnumber="5">Az Úr Isten megnyitotta fülemet, és én nem voltam engedetlen, hátra nem fordultam.</VERS>
       <VERS vnumber="6">Hátamat odaadám a verőknek, és orcámat a szaggatóknak, képemet nem födöztem be a gyalázás és köpdösés előtt.</VERS>
       <VERS vnumber="7">És az Úr Isten megsegít engemet, azért nem szégyenülök meg, ezért olyanná tettem képemet, mint a kova, és tudtam, hogy szégyent nem vallok.</VERS>
-      <VERS vnumber="8">Közel van, aki engem megigazít, ki perel énvelem? Álljunk együtt elő! Kicsoda peresem? közelegjen hozzám!</VERS>
+      <VERS vnumber="8">Közel van, aki engem megigazít, ki perel énvelem? Álljunk együtt elő! Kicsoda peresem? Közelegjen hozzám!</VERS>
       <VERS vnumber="9">Íme, az Úr Isten megsegít engem, kicsoda kárhoztatna engem? Íme, mindnyájan, mint a ruha megavulnak, moly emészti meg őket!</VERS>
-      <VERS vnumber="10">Ki féli közületek az Urat? és ki hallgat az ő szolgája szavára? ő, aki sötétségben jár és nincs fényesség neki, bízzék az Úr nevében, és támaszkodjék Istenhez!</VERS>
+      <VERS vnumber="10">Ki féli közületek az Urat, és ki hallgat az ő szolgája szavára? Ő, aki sötétségben jár és nincs fényesség neki, bízzék az Úr nevében, és támaszkodjék Istenhez!</VERS>
       <VERS vnumber="11">Íme, ti mind, akik tüzet gyújtotok, felövezvén magatokat tüzes nyilakkal, vettessetek tüzeteknek lángjába és a tüzes nyilakba, amelyeket meggyújtottatok! Kezemből jő ez rátok; fájdalomban fogtok feküdni!</VERS>
     </CHAPTER>
     <CHAPTER cnumber="51">
@@ -20945,7 +20945,7 @@
       <VERS vnumber="22">És ha azt mondod a te szívedben: Miért következnének ezek reám? A te hamisságod sokaságáért takartatik fel a te ruhád, és lesznek mezítelenekké a te sarkaid.</VERS>
       <VERS vnumber="23">Elváltoztathatja-e bőrét a szerecsen, és a párduc az ő foltosságát? [Úgy] ti is cselekedhettek jót, akik megszoktátok a gonoszt.</VERS>
       <VERS vnumber="24">Azért szétszórom őket, amint hányja-veti a pozdorját a pusztának szele.</VERS>
-      <VERS vnumber="25">Ez a te sorsod, a te kimért részed éntőlem, ezt mondja az Úr, aki elfelejtkeztél én rólam, és hittél a hazugságnak.</VERS>
+      <VERS vnumber="25">Ez a te sorsod, a te kimért részed éntőlem, ezt mondja az Úr, aki elfelejtkeztél énrólam, és hittél a hazugságnak.</VERS>
       <VERS vnumber="26">Azért én is arcodra borítom fel a te ruhádat, hogy látható legyen a te gyalázatod!</VERS>
       <VERS vnumber="27">A te paráznaságaidat és nyihogásaidat, bujálkodásodnak undokságát: a halmokon, a mezőn láttam a te utálatosságaidat. Jaj neked Jeruzsálem! Nem leszel tiszta ezután [se]? Meddig még?</VERS>
     </CHAPTER>
@@ -21585,7 +21585,7 @@
       <VERS vnumber="6">És szóla az Úr Jeremiás prófétának, mondván:</VERS>
       <VERS vnumber="7">Ezt mondja az Úr, Izrael Istene: Ezt mondjátok a Júda királyának, aki elküldött titeket énhozzám, hogy megkérdezzetek engem: Íme, a fáraó serege, amely kijött a ti segítségetekre, visszamegy Egyiptom földébe.</VERS>
       <VERS vnumber="8">És visszatérnek a káldeusok, és ostromolják e várost, és beveszik azt, és megégetik tűzzel.</VERS>
-      <VERS vnumber="9">Ezt mondja az Úr: Ne csaljátok meg magatokat, mondván: Bizonyoson elmennek mi rólunk a káldeusok; mert nem mennek el.</VERS>
+      <VERS vnumber="9">Ezt mondja az Úr: Ne csaljátok meg magatokat, mondván: Bizonyoson elmennek mirólunk a káldeusok; mert nem mennek el.</VERS>
       <VERS vnumber="10">Mert ha a káldeusoknak egész seregét megveritek is, akik ostromolnak titeket, és közülük [csak] néhány megsebesült marad is: valamennyi felkél az ő sátorából, és megégetik e várost tűzzel.</VERS>
       <VERS vnumber="11">És mikor a káldeusok serege elvonula Jeruzsálem alól a fáraó serege miatt,</VERS>
       <VERS vnumber="12">Jeremiás is kiindula Jeruzsálemből, menvén a Benjámin földére, hogy osztályrészt kapjon onnan a nép között.</VERS>
@@ -22206,7 +22206,7 @@
       <VERS vnumber="17">Ezért lett beteg a mi szívünk, ezekért homályosodtak meg a mi szemeink;</VERS>
       <VERS vnumber="18">A Sion hegyéért, hogy elpusztult; rókák futkosnak azon!</VERS>
       <VERS vnumber="19">Te Uram örökké megmaradsz; a te királyi széked nemzedékről nemzedékre!</VERS>
-      <VERS vnumber="20">Miért feledkezel el örökre mi rólunk? [miért] hagysz el minket hosszú időre?</VERS>
+      <VERS vnumber="20">Miért feledkezel el örökre mirólunk? [miért] hagysz el minket hosszú időre?</VERS>
       <VERS vnumber="21">Téríts vissza Uram magadhoz és visszatérünk; újítsd meg a mi napjainkat, mint régen.</VERS>
       <VERS vnumber="22">Mert bizony-bizony megvetettél minket; megharagudtál ránk felettébb!</VERS>
     </CHAPTER>
@@ -22330,7 +22330,7 @@
       <VERS vnumber="6">Minden lakóhelyeteken a városok elpusztuljanak, és a magaslatok elvesszenek, hogy elpusztuljanak és rommá legyenek oltáraitok, és törjenek össze és legyenek semmivé bálványaitok, és kivágattassanak naposzlopaitok, és eltöröltessenek csinálmányaitok.</VERS>
       <VERS vnumber="7">És elhulljon a sebesült közöttetek, hogy megtudjátok, hogy én vagyok az Úr.</VERS>
       <VERS vnumber="8">De maradékot hagyok, hogy legyenek közületek, akik megmenekedtek a fegyvertől a pogányok közt, mikor szétszórattok a tartományokban.</VERS>
-      <VERS vnumber="9">Akkor megemlékeznek én rólam menekültjeitek a pogányok közt, kik közé fogságba vitetének, mert megtörtem parázna szívüket, mely tőlem elszakadt, és bálványaikkal paráználkodó szemeiket, és megundorodnak önmaguk előtt a gonoszságokért, melyeket cselekedtek minden utálatosságuk szerint;</VERS>
+      <VERS vnumber="9">Akkor megemlékeznek énrólam menekültjeitek a pogányok közt, kik közé fogságba vitetének, mert megtörtem parázna szívüket, mely tőlem elszakadt, és bálványaikkal paráználkodó szemeiket, és megundorodnak önmaguk előtt a gonoszságokért, melyeket cselekedtek minden utálatosságuk szerint;</VERS>
       <VERS vnumber="10">És megismerik, hogy én vagyok az Úr: nem hiába mondottam, hogy megcselekszem velük e gonoszt.</VERS>
       <VERS vnumber="11">Így szólt az Úr Isten: Csapj tenyeredbe, toppants lábaddal és mondd: Jaj az Izrael háza minden gonosz utálatosságáért, mert fegyver, éhség és döghalál miatt hullanak el;</VERS>
       <VERS vnumber="12">Aki messze van, döghalál miatt hal meg, aki közel van, fegyver miatt esik el, és aki megmaradt biztonságban, éhség miatt hal meg; és teljessé teszem búsulásomat rajtuk.</VERS>
@@ -22778,7 +22778,7 @@
       <VERS vnumber="9">Rágalmazók voltak benned, hogy vért ontsanak, s a hegyeken ettek benned, fajtalanságot cselekedtek közepetted.</VERS>
       <VERS vnumber="10">Az atya szemérmét föltakarták benned, a havivér miatt tisztátalant erőszakolták benned.</VERS>
       <VERS vnumber="11">Egyik felebarátjának feleségével cselekedett utálatosságot, a másik meg menyét fertőztette meg fajtalanságban, s volt, aki húgát, atyjának leányát erőszakolta benned.</VERS>
-      <VERS vnumber="12">Ajándékokat vettek fel benned a vérontásra, uzsorát és kamatot szedtél, s nyerekedtél felebarátaidon csalárdsággal, s én rólam elfelejtkeztél, ezt mondja az Úr Isten.</VERS>
+      <VERS vnumber="12">Ajándékokat vettek fel benned a vérontásra, uzsorát és kamatot szedtél, s nyerekedtél felebarátaidon csalárdsággal, s énrólam elfelejtkeztél, ezt mondja az Úr Isten.</VERS>
       <VERS vnumber="13">És íme, összecsapom tenyeremet nyereségeden, amelyet csináltál, és a vérontásokon, melyek lőnek tebenned.</VERS>
       <VERS vnumber="14">Vajon megállhat-e szíved, avagy erősek lesznek-e kezeid azokban a napokban, mikor én számolok veled? Én, az Úr, szólottam és meg is cselekszem.</VERS>
       <VERS vnumber="15">És eloszlatlak téged a pogányok közé, és szétszórlak a tartományokba, s véget vetek tisztátalanságodnak.</VERS>
@@ -22834,7 +22834,7 @@
       <VERS vnumber="32">Így szól az Úr Isten: Nénéd poharát megiszod, mely mély és széles; leszen nevetségedre s csúfoltatásodra, hogy sok fér bele.</VERS>
       <VERS vnumber="33">Részegséggel és bánattal megtelsz; pusztaság és elpusztulás pohara a te nénéd, Samaria pohara!</VERS>
       <VERS vnumber="34">Meg kell innod azt s fenékig hajtanod; és cserepein rágódni fogsz, emlőidet megszaggatod azokon, mert én szólottam, ezt mondja az Úr Isten.</VERS>
-      <VERS vnumber="35">Ennek okáért ezt mondja az Úr Isten: Mivelhogy elfelejtkeztél én rólam s hátad mögé vetettél engemet, te is hordozd fajtalanságodat és paráznaságaidat.</VERS>
+      <VERS vnumber="35">Ennek okáért ezt mondja az Úr Isten: Mivelhogy elfelejtkeztél énrólam s hátad mögé vetettél engemet, te is hordozd fajtalanságodat és paráznaságaidat.</VERS>
       <VERS vnumber="36">És monda az Úr nekem: Embernek fia, avagy nem ítéled-e Oholát és Oholibát? Hirdesd nekik utálatosságaikat.</VERS>
       <VERS vnumber="37">Mert házasságot törtek, és vér van kezeiken, és bálványaikkal törtek házasságot, és fiaikat is, kiket szültek vala nekem, tűzben nekik áldozák azok eledeléül.</VERS>
       <VERS vnumber="38">Sőt ezt is cselekedték velem: megfertőzteték az én szent helyemet azon a napon, és szombatjaimat megszentségteleníték.</VERS>
@@ -25497,7 +25497,7 @@
       <VERS vnumber="29">Nemde, két verebecskét meg lehet venni egy kis fillérért? És egy sem esik azok közül a földre a ti Atyátok akarata nélkül!</VERS>
       <VERS vnumber="30">Nektek pedig még a fejetek hajszálai is mind számon vannak.</VERS>
       <VERS vnumber="31">Ne féljetek azért; ti sok verebecskénél drágábbak vagytok.</VERS>
-      <VERS vnumber="32">Valaki azért vallást tesz én rólam az emberek előtt, én is vallást teszek arról az én mennyei Atyám előtt;</VERS>
+      <VERS vnumber="32">Valaki azért vallást tesz énrólam az emberek előtt, én is vallást teszek arról az én mennyei Atyám előtt;</VERS>
       <VERS vnumber="33">Aki pedig megtagad engem az emberek előtt, én is megtagadom azt az én mennyei Atyám előtt.</VERS>
       <VERS vnumber="34">Ne gondoljátok, hogy azért jöttem, hogy békességet bocsássak e földre; nem azért jöttem, hogy békességet bocsássak, hanem hogy fegyvert.</VERS>
       <VERS vnumber="35">Mert azért jöttem, hogy meghasonlást támasszak az ember és az ő atyja, a leány és az ő anyja, a meny és az ő napa közt;</VERS>
@@ -25515,7 +25515,7 @@
       <VERS vnumber="3">Monda neki: Te vagy-e az, aki eljövendő, vagy mást várjunk?</VERS>
       <VERS vnumber="4">És felelvén Jézus, monda nekik: Menjetek el és jelentsétek Jánosnak, amiket hallotok és láttok:</VERS>
       <VERS vnumber="5">A vakok látnak, és a sánták járnak; a poklosok megtisztulnak és a süketek hallanak; a halottak föltámadnak, és a szegényeknek evangélium hirdettetik;</VERS>
-      <VERS vnumber="6">És boldog, aki én bennem meg nem botránkozik.</VERS>
+      <VERS vnumber="6">És boldog, aki énbennem meg nem botránkozik.</VERS>
       <VERS vnumber="7">Mikor pedig azok elmentek vala, szólni kezde Jézus a sokaságnak Jánosról: Mit látni mentetek ki a pusztába? Nádszálat-e, amit a szél hajtogat?</VERS>
       <VERS vnumber="8">Hát mit látni mentetek ki? Puha ruhába öltözött embert-e? Íme akik puha ruhákat viselnek, a királyok palotáiban vannak.</VERS>
       <VERS vnumber="9">Hát mit látni mentetek ki? Prófétát-e? Bizony, mondom nektek, prófétánál is nagyobbat!</VERS>
@@ -25563,7 +25563,7 @@
       <VERS vnumber="19">Nem verseng, és nem kiált; az utcákon senki nem hallja szavát.</VERS>
       <VERS vnumber="20">A megrepedezett nádat nem töri el, és a pislogó gyertyabelet nem oltja ki, mígnem diadalomra viszi az ítéletet.</VERS>
       <VERS vnumber="21">És az ő nevében reménykednek majd a pogányok.</VERS>
-      <VERS vnumber="22">Akkor egy vak és néma ördöngőst hoztak ő eléje; és meggyógyítá azt, annyira, hogy a vak és néma mind beszél, mind lát vala.</VERS>
+      <VERS vnumber="22">Akkor egy vak és néma ördöngőst hoztak őeléje; és meggyógyítá azt, annyira, hogy a vak és néma mind beszél, mind lát vala.</VERS>
       <VERS vnumber="23">És elálmélkodék az egész sokaság, és monda: Vajon nem ez-e Dávidnak ama Fia?</VERS>
       <VERS vnumber="24">A farizeusok pedig ezt hallván, mondának: Ez nem űzi ki az ördögöket, hanemha Belzebubbal, az ördögök fejedelmével.</VERS>
       <VERS vnumber="25">Jézus pedig, tudva az ő gondolataikat, monda nekik: Minden ország, amely magával meghasonlik, elpusztul; és egy város vagy háznép sem állhat meg, amely meghasonlik magával.</VERS>
@@ -25986,7 +25986,7 @@
       <VERS vnumber="39">A második pedig hasonlatos ehhez: Szeresd felebarátodat, mint magadat.</VERS>
       <VERS vnumber="40">E két parancsolattól függ az egész törvény és a próféták.</VERS>
       <VERS vnumber="41">Mikor pedig a farizeusok összegyülekezének, kérdezé őket Jézus,</VERS>
-      <VERS vnumber="42">Mondván: Miképpen vélekedtek ti a Krisztus felől? kinek a fia? Mondának neki: A Dávidé.</VERS>
+      <VERS vnumber="42">Mondván: Miképpen vélekedtek ti a Krisztus felől, kinek a fia? Mondának neki: A Dávidé.</VERS>
       <VERS vnumber="43">Monda nekik: Miképpen hívja tehát őt Dávid lélekben Urának, ezt mondván:</VERS>
       <VERS vnumber="44">Monda az Úr az én Uramnak: Ülj az én jobb kezem felől, míglen vetem a te ellenségeidet a te lábaid alá zsámolyul.</VERS>
       <VERS vnumber="45">Ha tehát Dávid Urának hívja őt, mi módon fia?</VERS>
@@ -26318,7 +26318,7 @@
       <VERS vnumber="12">És a Lélek azonnal elragadá őt a pusztába.</VERS>
       <VERS vnumber="13">És ott volt a pusztában negyven napig kísértetve a Sátántól, és a vad állatokkal vala együtt; és az angyalok szolgálnak vala neki.</VERS>
       <VERS vnumber="14">Minekutána pedig János tömlöcbe vettetett, elméne Jézus Galileába, prédikálván az Isten országának evangéliumát,</VERS>
-      <VERS vnumber="15">És mondván: Bétölt az idő, és elközelített az Istennek országa; térjetek meg, és higgyetek az evangéliumban.</VERS>
+      <VERS vnumber="15">És mondván: Betelt az idő, és elközelített az Istennek országa; térjetek meg, és higgyetek az evangéliumban.</VERS>
       <VERS vnumber="16">Mikor pedig Galilea tengere mellett járt, látá Simont és Andrást, annak testvérét, amint a tengerbe hálót vetének; mert halászok valának.</VERS>
       <VERS vnumber="17">És monda nekik Jézus: Kövessetek engem, és én azt művelem, hogy embereket halásszatok.</VERS>
       <VERS vnumber="18">És azonnal elhagyván az ő hálóikat, követék őt.</VERS>
@@ -26327,7 +26327,7 @@
       <VERS vnumber="21">És bemenének Kapernaumba; és mindjárt szombatnapon bemenvén a zsinagógába, tanít vala.</VERS>
       <VERS vnumber="22">És elálmélkodának az ő tanításán; mert úgy tanítja vala őket, mint akinek hatalma van, és nem úgy mint az írástudók.</VERS>
       <VERS vnumber="23">Vala pedig azok zsinagógájában egy ember, akiben tisztátalan lélek volt, és felkiálta,</VERS>
-      <VERS vnumber="24">És monda: Ah! mi dolgunk van nekünk veled, názáreti Jézus? Azért jöttél-e, hogy elveszíts minket? Tudom, hogy ki vagy te: az Istennek Szentje.</VERS>
+      <VERS vnumber="24">És monda: Ah! Mi dolgunk van nekünk veled, názáreti Jézus? Azért jöttél-e, hogy elveszíts minket? Tudom, hogy ki vagy te: az Istennek Szentje.</VERS>
       <VERS vnumber="25">És megdorgálá őt Jézus, mondván: Némulj meg, és menj ki belőle.</VERS>
       <VERS vnumber="26">És a tisztátalan lélek megszaggatá őt, és fennszóval kiáltva, kiméne belőle.</VERS>
       <VERS vnumber="27">És mindnyájan elálmélkodának, annyira, hogy egymás között kérdezgeték, mondván: Mi ez? Micsoda új tudomány ez, hogy hatalommal parancsol a tisztátalan lelkeknek is, és engedelmeskednek neki?</VERS>
@@ -26357,7 +26357,7 @@
       <VERS vnumber="4">És mivel a sokaság miatt nem férkőzhettek azzal őhozzá, megbonták ama háznak fedelét, ahol ő vala, és rést törvén, leereszték a nyoszolyát, amelyben a gutaütött feküdt.</VERS>
       <VERS vnumber="5">Jézus pedig azoknak hitét látván, monda a gutaütöttnek: Fiam, megbocsáttattak neked a te bűneid.</VERS>
       <VERS vnumber="6">Valának pedig ott némely írástudók, akik ott ülnek vala, szívükben így okoskodván:</VERS>
-      <VERS vnumber="7">Mi dolog, hogy ez ilyen káromlásokat szól? ki bocsáthatja meg a bűnöket, hanemha egyedül az Isten?</VERS>
+      <VERS vnumber="7">Mi dolog, hogy ez ilyen káromlásokat szól? Ki bocsáthatja meg a bűnöket, hanemha egyedül az Isten?</VERS>
       <VERS vnumber="8">És Jézus azonnal észrevevé az ő lelkével, hogy azok magukban így okoskodnak, és monda nekik: Miért gondoljátok ezeket a ti szívetekben?</VERS>
       <VERS vnumber="9">Mi könnyebb, azt mondanom-e a gutaütöttnek: Megbocsáttattak neked a te bűneid, vagy ezt mondanom: Kelj fel, vedd fel a te nyoszolyádat, és járj?</VERS>
       <VERS vnumber="10">Hogy pedig megtudjátok, hogy az ember Fiának van hatalma e földön a bűnöket megbocsátani, monda a gutaütöttnek:</VERS>
@@ -27352,7 +27352,7 @@
       <VERS vnumber="20">Mikor azért azok a férfiak hozzámentek, mondának: Keresztelő János küldött minket tehozzád, mondván: Te vagy-e az, aki eljövendő [vala], vagy mást várjunk?</VERS>
       <VERS vnumber="21">Azon órában pedig sokakat gyógyíta meg betegségekből, csapásokból, tisztátalan lelkektől, és sok vaknak adá meg szeme világát.</VERS>
       <VERS vnumber="22">És felelvén Jézus, monda nekik: Elmenvén mondjátok meg Jánosnak, amiket láttatok és hallottatok: hogy a vakok szemeik világát veszik, a sánták járnak, a poklosok megtisztulnak, a süketek hallanak, a halottak feltámadnak, a szegényeknek az evangélium prédikáltatik.</VERS>
-      <VERS vnumber="23">És boldog, valaki én bennem meg nem botránkozik.</VERS>
+      <VERS vnumber="23">És boldog, valaki énbennem meg nem botránkozik.</VERS>
       <VERS vnumber="24">Mikor pedig elmentek a János követei, kezdé mondani a sokaságnak János felől: Mit látni mentetek ki a pusztába? szélingatta nádszálat-e?</VERS>
       <VERS vnumber="25">Hát mit látni mentetek ki? puha ruhákba öltözött embert-e? Íme akik drága öltözetben és gyönyörűségben vannak, a királyok palotáiban vannak.</VERS>
       <VERS vnumber="26">Hát mit látni mentetek ki? Prófétát-e? Bizony mondom nektek, prófétánál is nagyobbat.</VERS>
@@ -27611,7 +27611,7 @@
       <VERS vnumber="5">De megmondom nektek, kitől féljetek: Féljetek attól, aki minekutána megöl, van arra is hatalma, hogy a gyehennára vessen. Bizony, mondom nektek, ettől féljetek.</VERS>
       <VERS vnumber="6">Nemde öt verebet meg lehet venni két filléren? és egy sincs azok közül Istennél elfelejtve.</VERS>
       <VERS vnumber="7">De nektek a fejetek hajszálai is mind számon vannak. Ne féljetek azért, sok verébnél drágábbak vagytok.</VERS>
-      <VERS vnumber="8">Mondom pedig nektek: Valaki vallást tesz én rólam az emberek előtt, az embernek Fia is vallást tesz arról az Isten angyalai előtt;</VERS>
+      <VERS vnumber="8">Mondom pedig nektek: Valaki vallást tesz énrólam az emberek előtt, az embernek Fia is vallást tesz arról az Isten angyalai előtt;</VERS>
       <VERS vnumber="9">Aki pedig megtagad engem az emberek előtt, megtagadtatik az Isten angyalai előtt.</VERS>
       <VERS vnumber="10">És ha valaki valamit mond az embernek Fia ellen, megbocsáttatik annak; de annak, aki a Szent Lélek ellen szól káromlást, meg nem bocsáttatik.</VERS>
       <VERS vnumber="11">Mikor pedig a zsinagógákba visznek benneteket, és a fejedelmek és hatalmasságok elé, ne aggodalmaskodjatok, mimódon vagy mit szóljatok védelmetekre, vagy mit mondjatok;</VERS>
@@ -28059,7 +28059,7 @@
       <VERS vnumber="28">Ti vagytok pedig azok, kik megmaradtatok énvelem az én kísérteteimben;</VERS>
       <VERS vnumber="29">Én azért adok nektek, miképpen az én Atyám adott nekem, országot,</VERS>
       <VERS vnumber="30">Hogy egyetek és igyatok az én asztalomon az én országomban, és üljetek királyi székeken, ítélvén az Izraelnek tizenkét nemzetségét.</VERS>
-      <VERS vnumber="31">Monda pedig az Úr: Simon! Simon! íme a Sátán kikért titeket, hogy megrostáljon, mint a búzát;</VERS>
+      <VERS vnumber="31">Monda pedig az Úr: Simon! Simon! Íme a Sátán kikért titeket, hogy megrostáljon, mint a búzát;</VERS>
       <VERS vnumber="32">De én imádkoztam érted, hogy el ne fogyatkozzék a te hited: te azért idővel megtérvén, a te atyádfiait erősítsed.</VERS>
       <VERS vnumber="33">Ő pedig monda neki: Uram, teveled kész vagyok mind tömlöcre, mind halálra menni!</VERS>
       <VERS vnumber="34">És ő monda: Mondom neked Péter: Ma nem szól addig a kakas, míg te háromszor meg nem tagadod, hogy ismersz engem.</VERS>
@@ -28143,7 +28143,7 @@
       <VERS vnumber="39">A felfüggesztett gonosztevők közül pedig az egyik szidalmazá őt, mondván: Ha te vagy a Krisztus, szabadítsd meg magadat, minket is!</VERS>
       <VERS vnumber="40">Felelvén pedig a másik, megdorgálá őt, mondván: Az Istent sem féled-e te? Hiszen te ugyanazon ítélet alatt vagy!</VERS>
       <VERS vnumber="41">És mi ugyan méltán; mert a mi cselekedetünknek méltó büntetését vesszük: ez pedig semmi méltatlan dolgot nem cselekedett.</VERS>
-      <VERS vnumber="42">És monda Jézusnak: Uram, emlékezzél meg én rólam, mikor eljősz a te országodban!</VERS>
+      <VERS vnumber="42">És monda Jézusnak: Uram, emlékezzél meg énrólam, mikor eljősz a te országodban!</VERS>
       <VERS vnumber="43">És monda neki Jézus: Bizony mondom neked: Ma velem leszel a paradicsomban.</VERS>
       <VERS vnumber="44">Vala pedig mintegy hat óra, és sötétség lőn az egész tartományban mind kilenc órakorig.</VERS>
       <VERS vnumber="45">És meghomályosodék a nap, és a templom kárpitja középen ketté hasada.</VERS>
@@ -28209,7 +28209,7 @@
       <VERS vnumber="46">És monda nekik: Így van megírva, és így kellett szenvedni a Krisztusnak, és feltámadni a halálból harmadnapon:</VERS>
       <VERS vnumber="47">És prédikáltatni az ő nevében a megtérésnek és a bűnök bocsánatának minden pogányok között, Jeruzsálemtől elkezdve.</VERS>
       <VERS vnumber="48">Ti vagytok pedig ezeknek bizonyságai.</VERS>
-      <VERS vnumber="49">És íme én elküldöm ti reátok az én Atyámnak ígéretét; ti pedig maradjatok Jeruzsálem városában, mígnem felruháztattok mennyei erővel.</VERS>
+      <VERS vnumber="49">És íme én elküldöm tireátok az én Atyámnak ígéretét; ti pedig maradjatok Jeruzsálem városában, mígnem felruháztattok mennyei erővel.</VERS>
       <VERS vnumber="50">Kivivé pedig őket Bethániáig; és felemelvén az ő kezeit, megáldá őket.</VERS>
       <VERS vnumber="51">És lőn, hogy míg áldá őket, tőlük elszakadván, felviteték a mennybe.</VERS>
       <VERS vnumber="52">Ők pedig imádván őt, visszatérének nagy örömmel Jeruzsálembe;</VERS>
@@ -28303,9 +28303,9 @@
       <VERS vnumber="2">Ez jöve Jézushoz éjjel, és monda neki: Mester, tudjuk, hogy Istentől jöttél tanítóul; mert senki sem teheti e jeleket, amelyeket te teszel, hanemha az Isten van vele.</VERS>
       <VERS vnumber="3">Felele Jézus és monda neki: Bizony, bizony mondom neked: ha valaki újonnan nem születik, nem láthatja az Isten országát.</VERS>
       <VERS vnumber="4">Monda neki Nikodémus: Mimódon születhetik az ember, ha vén? Vajon bemehet-e az ő anyjának méhébe másodszor, és születhetik-e?</VERS>
-      <VERS vnumber="5">Felele Jézus: Bizony, bizony mondom neked: Ha valaki nem születik víztől és Lélektől, nem mehet be az Isten országába.</VERS>
-      <VERS vnumber="6">Ami testtől született, test az; és ami Lélektől született, lélek az.</VERS>
-      <VERS vnumber="7">Ne csodáld, hogy azt mondám neked: Szükség nektek újonnan születnetek.</VERS>
+      <VERS vnumber="5">Felele Jézus: Bizony, bizony mondom neked: ha valaki nem születik víztől és Lélektől, nem mehet be az Isten országába.</VERS>
+      <VERS vnumber="6">Ami testtől született, test az, és ami Lélektől született, lélek az.</VERS>
+      <VERS vnumber="7">Ne csodáld, hogy azt mondám neked: szükség nektek újonnan születnetek.</VERS>
       <VERS vnumber="8">A szél fú, ahová akar, és annak zúgását hallod, de nem tudod honnan jő és hová megy: így van mindenki, aki Lélektől született.</VERS>
       <VERS vnumber="9">Felele Nikodémus és monda neki: Mimódon lehetnek ezek?</VERS>
       <VERS vnumber="10">Felele Jézus és monda neki: Te Izrael tanítója vagy, és nem tudod ezeket?</VERS>
@@ -28438,7 +28438,7 @@
       <VERS vnumber="43">Én az én Atyám nevében jöttem, és nem fogadtatok be engem; ha más jőne a maga nevében, azt befogadnátok.</VERS>
       <VERS vnumber="44">Mimódon hihettek ti, akik egymástól nyertek dicsőséget, és azt a dicsőséget, amely az egy Istentől van, nem keresitek?</VERS>
       <VERS vnumber="45">Ne állítsátok, hogy én vádollak majd benneteket az Atyánál; van aki vádol titeket, Mózes, akiben ti reménykedtetek.</VERS>
-      <VERS vnumber="46">Mert ha hinnétek Mózesnek, nekem is hinnétek; mert én rólam írt ő.</VERS>
+      <VERS vnumber="46">Mert ha hinnétek Mózesnek, nekem is hinnétek; mert énrólam írt ő.</VERS>
       <VERS vnumber="47">Ha pedig az ő írásainak nem hisztek, mimódon hisztek az én beszédeimnek?</VERS>
     </CHAPTER>
     <CHAPTER cnumber="6">
@@ -28927,7 +28927,7 @@
       <VERS vnumber="23">Aki engem gyűlöl, gyűlöli az én Atyámat is.</VERS>
       <VERS vnumber="24">Ha ama cselekedeteket nem cselekedtem volna közöttük, amelyeket senki más nem cselekedett, nem volna bűnük; de most láttak is, gyűlöltek is, mind engem, mind az én Atyámat.</VERS>
       <VERS vnumber="25">De [azért lőn így], hogy beteljesedjék a mondás, amely megíratott az ő törvényükben: Ok nélkül gyűlöltek engem.</VERS>
-      <VERS vnumber="26">Mikor pedig eljő majd a Vigasztaló, akit én küldök nektek az Atyától, az igazságnak Lelke, aki az Atyától származik, az tesz majd én rólam bizonyságot.</VERS>
+      <VERS vnumber="26">Mikor pedig eljő majd a Vigasztaló, akit én küldök nektek az Atyától, az igazságnak Lelke, aki az Atyától származik, az tesz majd énrólam bizonyságot.</VERS>
       <VERS vnumber="27">De ti is bizonyságot tesztek; mert kezdettől fogva énvelem vagytok.</VERS>
     </CHAPTER>
     <CHAPTER cnumber="16">
@@ -29094,7 +29094,7 @@
       <VERS vnumber="12">És láta két angyalt fehér ruhában ülni, egyiket fejtől, másikat lábtól, ahol a Jézus teste feküdt vala.</VERS>
       <VERS vnumber="13">És mondának azok neki: Asszony mit sírsz? Monda nekik: Mert elvitték az én Uramat, és nem tudom, hova tették őt.</VERS>
       <VERS vnumber="14">És mikor ezeket mondotta, hátra fordula, és látá Jézust [ott] állani, és nem tudja vala, hogy Jézus az.</VERS>
-      <VERS vnumber="15">Monda neki Jézus: Asszony, mit sírsz? kit keresel? Az pedig azt gondolván, hogy a kertész az, monda neki: Uram, ha te vitted el őt, mondd meg nekem, hová tetted őt, és én elviszem őt.</VERS>
+      <VERS vnumber="15">Monda neki Jézus: Asszony, mit sírsz? Kit keresel? Az pedig azt gondolván, hogy a kertész az, monda neki: Uram, ha te vitted el őt, mondd meg nekem, hová tetted őt, és én elviszem őt.</VERS>
       <VERS vnumber="16">Monda neki Jézus: Mária! Az megfordulván, monda neki: Rabbóni! ami azt teszi: Mester!</VERS>
       <VERS vnumber="17">Monda neki Jézus: Ne illess engem; mert nem mentem még fel az én Atyámhoz; hanem menj az én atyámfiaihoz és mondd nekik: Felmegyek az én Atyámhoz és a ti Atyátokhoz, és az én Istenemhez, és a ti Istenetekhez.</VERS>
       <VERS vnumber="18">Elméne Mária Magdaléna, hirdetvén a tanítványoknak, hogy látta az Urat, és [hogy] ezeket mondotta neki.</VERS>
@@ -30374,7 +30374,7 @@
       <VERS vnumber="18">Felszabadulván pedig a bűn alól, az igazságnak szolgáivá lettetek.</VERS>
       <VERS vnumber="19">Emberi módon szólok a ti testeteknek erőtlensége miatt. Mert amiképpen oda szántátok a ti tagjaitokat a tisztátalanságnak és a hamisságnak szolgáiul a hamisságra: azonképpen szánjátok oda most a ti tagjaitokat szolgáiul az igazságnak a megszenteltetésre.</VERS>
       <VERS vnumber="20">Mert mikor a bűn szolgái valátok, az igazságtól szabadok valátok.</VERS>
-      <VERS vnumber="21">Micsoda gyümölcsét vettétek azért akkor azoknak, amiket most szégyenletek? mert azoknak a vége halál.</VERS>
+      <VERS vnumber="21">Micsoda gyümölcsét vettétek azért akkor azoknak, amiket most szégyenletek? Mert azoknak a vége halál.</VERS>
       <VERS vnumber="22">Most pedig, minekutána felszabadultatok a bűn alól, szolgáivá lettetek pedig az Istennek: megvan a gyümölcsötök a megszenteltetésre, a vége pedig örök élet.</VERS>
       <VERS vnumber="23">Mert a bűn zsoldja halál; az Isten kegyelmi ajándéka pedig örök élet a mi Urunk Krisztus Jézusban.</VERS>
     </CHAPTER>
@@ -30385,7 +30385,7 @@
       <VERS vnumber="4">Azért atyámfiai, ti is meghaltatok a törvénynek a Krisztus teste által, hogy legyetek máséi, azéi, aki a halálból feltámasztatott, hogy gyümölcsöt teremjünk Istennek.</VERS>
       <VERS vnumber="5">Mert mikor a testben voltunk, a bűnök indulatai a törvény által dolgoztak a mi tagjainkban, hogy gyümölcsözzenek a halálnak;</VERS>
       <VERS vnumber="6">Most pedig megszabadultunk a törvénytől, minekutána meghaltunk arra nézve, amely által lekötve tartattunk; hogy szolgáljunk a léleknek újságában és nem a betű óságában.</VERS>
-      <VERS vnumber="7">Mit mondunk tehát? A törvény bűn-e? Távol legyen: sőt inkább a bűnt nem ismertem, hanem csak a törvény által; mert a kívánságról sem tudtam volna, ha a törvény nem mondaná: Ne kívánjad.</VERS>
+      <VERS vnumber="7">Mit mondunk tehát? A törvény bűn-e? Távol legyen! Sőt, inkább a bűnt nem ismertem, hanem csak a törvény által; mert a kívánságról sem tudtam volna, ha a törvény nem mondaná: Ne kívánjad.</VERS>
       <VERS vnumber="8">De a bűn alkalmat vévén, a parancsolat által nemzett bennem minden kívánságot; mert törvény nélkül holt a bűn.</VERS>
       <VERS vnumber="9">Én pedig éltem régen a törvény nélkül: de ama parancsolatnak eljövetelével felelevenedék a bűn,</VERS>
       <VERS vnumber="10">Én pedig meghalék; és úgy találtaték, hogy az a parancsolat, mely életre való, nekem halálomra van.</VERS>
@@ -30396,7 +30396,7 @@
       <VERS vnumber="15">Mert amit cselekeszem, nem ismerem: mert nem azt művelem, amit akarok, hanem amit gyűlölök, azt cselekeszem.</VERS>
       <VERS vnumber="16">Ha pedig azt cselekszem, amit nem akarok, megegyezem a törvénnyel, hogy jó.</VERS>
       <VERS vnumber="17">Most azért már nem én cselekszem azt, hanem a bennem lakozó bűn.</VERS>
-      <VERS vnumber="18">Mert tudom, hogy nem lakik én bennem, azaz a testemben jó; mert az akarás megvan bennem, de a jó véghezvitelét nem találom.</VERS>
+      <VERS vnumber="18">Mert tudom, hogy nem lakik énbennem, azaz a testemben jó; mert az akarás megvan bennem, de a jó véghezvitelét nem találom.</VERS>
       <VERS vnumber="19">Mert nem a jót cselekeszem, melyet akarok; hanem a gonoszt cselekeszem, melyet nem akarok.</VERS>
       <VERS vnumber="20">Ha pedig én azt cselekeszem, amit nem akarok, nem én művelem már azt, hanem a bennem lakozó bűn.</VERS>
       <VERS vnumber="21">Megtalálom azért magamban, ki a jót akarom cselekedni, ezt a törvényt, hogy a bűn megvan bennem.</VERS>
@@ -30916,7 +30916,7 @@
       <VERS vnumber="19">Mit mondok tehát? Hogy a bálvány valami, vagy hogy a bálványáldozat valami?</VERS>
       <VERS vnumber="20">Sőt, hogy amit a pogányok áldoznak, ördögöknek áldozzák és nem Istennek; nem akarom pedig, hogy ti az ördögökkel legyetek közösségben.</VERS>
       <VERS vnumber="21">Nem ihatjátok az Úr poharát és az ördögök poharát; nem lehettek az Úr asztalának és az ördögök asztalának részesei.</VERS>
-      <VERS vnumber="22">Vagy haragra ingereljük az Urat? avagy erősebbek vagyunk-e nálánál?</VERS>
+      <VERS vnumber="22">Vagy haragra ingereljük az Urat? Avagy erősebbek vagyunk-e nála?</VERS>
       <VERS vnumber="23">Minden szabad nekem, de nem minden használ; minden szabad nekem, de nem minden épít.</VERS>
       <VERS vnumber="24">Senki ne keresse, ami az övé, hanem ki-ki azt, ami a másé.</VERS>
       <VERS vnumber="25">Mindent, amit a mészárszékben árulnak, megegyetek, semmit sem tudakozódván a lelkiismeret miatt.</VERS>
@@ -30931,7 +30931,7 @@
     </CHAPTER>
     <CHAPTER cnumber="11">
       <VERS vnumber="1">Legyetek az én követőim, mint én is a Krisztusé.</VERS>
-      <VERS vnumber="2">Dicsérlek pedig titeket atyámfiai, hogy én rólam mindenben megemlékeztek, és amiképpen meghagytam nektek, rendeléseimet megtartjátok.</VERS>
+      <VERS vnumber="2">Dicsérlek pedig titeket atyámfiai, hogy énrólam mindenben megemlékeztek, és amiképpen meghagytam nektek, rendeléseimet megtartjátok.</VERS>
       <VERS vnumber="3">Akarom pedig, hogy tudjátok, hogy minden férfiúnak feje a Krisztus; az asszonynak feje pedig a férfiú; a Krisztusnak feje pedig az Isten.</VERS>
       <VERS vnumber="4">Minden férfiú, aki befedett fővel imádkozik avagy prófétál, megcsúfolja az ő fejét.</VERS>
       <VERS vnumber="5">Minden asszony pedig, aki befedetlen fővel imádkozik avagy prófétál, megcsúfolja az ő fejét, mert egy és ugyanaz, mintha megnyíretett volna.</VERS>
@@ -31396,7 +31396,7 @@
       <VERS vnumber="6">Mert ha dicsekedni akarok, nem leszek esztelen; mert igazságot mondok; de megtürtőztetem magamat, hogy valaki többnek ne tartson, mint aminek lát, vagy amit hall tőlem.</VERS>
       <VERS vnumber="7">És hogy a kijelentések nagysága miatt el ne bizakodjam, tövis adatott nekem a testembe, a Sátán angyala, hogy gyötörjön engem, hogy felettébb el ne bizakodjam.</VERS>
       <VERS vnumber="8">Ezért háromszor könyörögtem az Úrnak, hogy távozzék el [ez] tőlem;</VERS>
-      <VERS vnumber="9">És ezt mondá nekem: Elég neked az én kegyelmem; mert az én erőm erőtlenség által végeztetik el. Nagy örömest dicsekeszem azért az én erőtelenségeimmel, hogy a Krisztus ereje lakozzék én bennem.</VERS>
+      <VERS vnumber="9">És ezt mondá nekem: Elég neked az én kegyelmem; mert az én erőm erőtlenség által végeztetik el. Nagy örömest dicsekeszem azért az én erőtelenségeimmel, hogy a Krisztus ereje lakozzék énbennem.</VERS>
       <VERS vnumber="10">Annak okáért gyönyörködöm az erőtlenségekben, bántalmazásokban, nyomorúságokban, üldözésekben és szorongattatásokban Krisztusért; mert amikor erőtelen vagyok, akkor vagyok erős.</VERS>
       <VERS vnumber="11">Dicsekedvén, balgataggá lettem; ti kényszerítettetek reá. Mert nektek kellett volna engem ajánlanotok; mert semmiben sem vagyok alábbvaló a fő-fő apostoloknál, noha semmi vagyok.</VERS>
       <VERS vnumber="12">Apostolságomnak jelei megbizonyosodtak közöttetek sok tűrésben, jelekben, csodákban és erőkben is.</VERS>
@@ -31443,7 +31443,7 @@
       <VERS vnumber="13">Mert hallottátok, mint forgolódtam én egykor a zsidóságban, hogy én felette igen háborgattam az Isten anyaszentegyházát, és pusztítottam azt.</VERS>
       <VERS vnumber="14">És felülmúltam a zsidóságban nemzetembeli sok kortársamat, szerfelett rajongván atyai hagyományaimért.</VERS>
       <VERS vnumber="15">De mikor az Istennek tetszett, ki elválasztott engem az én anyám méhétől fogva és elhívott az ő kegyelme által,</VERS>
-      <VERS vnumber="16">Hogy kijelentse az ő Fiát én bennem, hogy hirdessem őt a pogányok között: azonnal nem tanácskoztam testtel és vérrel,</VERS>
+      <VERS vnumber="16">Hogy kijelentse az ő Fiát énbennem, hogy hirdessem őt a pogányok között: azonnal nem tanácskoztam testtel és vérrel,</VERS>
       <VERS vnumber="17">Sem nem mentem Jeruzsálembe az előttem való apostolokhoz, hanem elmentem Arábiába, és ismét visszatértem Damaszkuszba.</VERS>
       <VERS vnumber="18">Azután három esztendő múlva fölmentem Jeruzsálembe, hogy Pétert meglátogassam, és nála maradtam tizenöt napig.</VERS>
       <VERS vnumber="19">Az apostolok közül pedig mást nem láttam, hanem [csak] Jakabot, az Úr atyjafiát.</VERS>
@@ -32442,7 +32442,7 @@
       <VERS vnumber="2">Akit tett mindennek örökösévé, aki által a világot is teremtette,</VERS>
       <VERS vnumber="3">Aki az ő dicsőségének visszatükröződése, és az ő valóságának képmása, aki hatalma szavával fenntartja a mindenséget, aki minket bűneinktől megtisztítván, üle a Felségnek jobbjára a magasságban,</VERS>
       <VERS vnumber="4">Annyival kiválóbb lévén az angyaloknál, amennyivel különb nevet örökölt azoknál.</VERS>
-      <VERS vnumber="5">Mert kinek mondotta valaha az angyalok közül: Én Fiam vagy te, én ma szültelek téged? és ismét: Én leszek neki Atyja és ő lesz nekem Fiam?</VERS>
+      <VERS vnumber="5">Mert kinek mondotta valaha az angyalok közül: Én Fiam vagy te, én ma szültelek téged? És ismét: Én leszek neki Atyja és ő lesz nekem Fiam?</VERS>
       <VERS vnumber="6">Viszont mikor behozza az ő elsőszülöttét a világba, így szól: És imádják őt az Istennek minden angyalai.</VERS>
       <VERS vnumber="7">És bár az angyalokról [így] szól: Ki az ő angyalait szelekké teszi és az ő szolgáit tűz lángjává,</VERS>
       <VERS vnumber="8">Ámde a Fiúról [így]: A te királyi széked óh Isten örökkön örökké. Igazságnak pálcája a te országodnak pálcája.</VERS>
@@ -32706,7 +32706,7 @@
       <VERS vnumber="37">Megköveztettek, kínpróbát szenvedtek, szétfűrészeltettek, kardra hányattak, juhoknak és kecskéknek bőrében bujdostak, nélkülözve, nyomorgattatva, gyötörtetve,</VERS>
       <VERS vnumber="38">Akikre nem volt méltó e világ, bujdosva pusztákon és hegyeken, meg barlangokban és a földnek hasadékaiban.</VERS>
       <VERS vnumber="39">És mindezek, noha hit által jó bizonyságot nyertek, nem kapták meg az ígéretet.</VERS>
-      <VERS vnumber="40">Mivel Isten mi felőlünk valami jobbról gondoskodott, hogy nálunk nélkül tökéletességre ne jussanak.</VERS>
+      <VERS vnumber="40">Mivel Isten mifelőlünk valami jobbról gondoskodott, hogy nálunk nélkül tökéletességre ne jussanak.</VERS>
     </CHAPTER>
     <CHAPTER cnumber="12">
       <VERS vnumber="1">Annak okáért mi is, kiket a bizonyságoknak ily nagy fellege vesz körül, félretéve minden akadályt és a megkörnyékező bűnt, kitartással fussuk meg az előttünk levő küzdő tért.</VERS>
@@ -33496,7 +33496,7 @@
       <VERS vnumber="1">És láték egy fenevadat feljőni a tengerből, amelynek hét feje és tíz szarva vala, és az ő szarvain tíz korona, és az ő fejein a káromlásnak neve.</VERS>
       <VERS vnumber="2">És e fenevad, amelyet láték, hasonló vala a párduchoz, és az ő lábai, mint a medvéé, és az ő szája, mint az oroszlán szája; és a sárkány adá az ő erejét annak, és az ő királyi székét, és nagy hatalmat.</VERS>
       <VERS vnumber="3">És látám, hogy egy az ő fejei közül mintegy halálos sebbel megsebesíttetett; de az ő halálos sebe meggyógyíttaték; és csodálván, az egész föld [követé] a fenevadat.</VERS>
-      <VERS vnumber="4">És imádák a sárkányt, aki a hatalmat adta a fenevadnak; és imádák a fenevadat, ezt mondván: Kicsoda hasonló e fenevadhoz? kicsoda viaskodhatik ővele?</VERS>
+      <VERS vnumber="4">És imádák a sárkányt, aki a hatalmat adta a fenevadnak; és imádák a fenevadat, ezt mondván: Kicsoda hasonló e fenevadhoz? Kicsoda viaskodhatik ővele?</VERS>
       <VERS vnumber="5">És adaték neki nagy dolgoknak és káromlásoknak szóló szája; és adaték neki hatalom, hogy cselekedjék negyvenkét hónapig.</VERS>
       <VERS vnumber="6">Megnyitá azért az ő száját Isten ellen való káromlásra, hogy szidalmazza az ő nevét és az ő sátorát, és azokat, akik a mennyben laknak.</VERS>
       <VERS vnumber="7">Az is adaték neki, hogy a szentek ellen hadakozzék, és őket legyőzze; és adaték neki hatalom minden nemzetségen, nyelven és népen.</VERS>
